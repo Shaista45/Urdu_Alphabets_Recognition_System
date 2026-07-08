@@ -1,1 +1,5 @@
+# Large model artifacts that should stay out of GitHub
+best_cnn.h5
+urdu_cnn_model.h5
 urdu_dnn_model.h5
+urdu_recognition_model.h5
